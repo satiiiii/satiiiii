@@ -1,38 +1,59 @@
-<h1 align="center">
-  <img src="assets/ciberseguranca.svg" width="100%" alt="Gabriel Cunha · Estudante de cibersegurança · Ciência da Computação na UNIFEOB">
-</h1>
+# Olá, eu sou o Gabriel 👋
 
-<p align="center">
-  <img alt="Aberto a oportunidades" src="https://img.shields.io/badge/Aberto%20a%20oportunidades-047857?style=for-the-badge">
-  <a href="https://github.com/satiiiii?tab=repositories"><img alt="Meus projetos" src="https://img.shields.io/badge/Meus%20projetos-6D28D9?style=for-the-badge&amp;logo=github&amp;logoColor=white"></a>
-  <a href="https://www.linkedin.com/in/sativlr/"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge"></a>
-</p>
+### Estudante de Ciência da Computação · Foco em Redes e Cibersegurança
 
-## 🔐 Sobre mim
+Estudo Ciência da Computação na UNIFEOB e construo minha base em segurança da informação **na prática**: desenvolvo ferramentas, documento o que aprendo e testo apenas em ambientes próprios ou autorizados.
 
-Sou apaixonado por **segurança digital**. Gosto de entender como redes e sistemas funcionam, onde surgem os riscos e como fortalecer a defesa. Estou colocando o que aprendo em prática em laboratórios e desenvolvendo projetos que compartilho aqui no GitHub.
+Busco minha **primeira oportunidade como estagiário ou analista júnior** em segurança ou infraestrutura, para aprender com um time e contribuir com análise, investigação e documentação.
 
-Busco minha **primeira oportunidade em cibersegurança**, como estagiário ou em uma vaga júnior. Quero aprender com a equipe e contribuir com análise, investigação e documentação.
+---
 
-## 🧭 O que estou estudando
+## 🔭 Projeto em destaque
 
-- **Infraestrutura e redes** · Linux, TCP/IP, DNS e controle de acesso.
-- **Segurança defensiva** · Análise de logs, triagem de alertas e resposta a incidentes.
-- **Red Team** · Fundamentos de segurança ofensiva e avaliação de controles em laboratórios autorizados.
-- **Gestão de vulnerabilidades** · Priorização por risco e acompanhamento de correções.
+### [🕵️ netdetective](https://github.com/satiiiii/netdetective)
+Scanner de rede em Python que descobre os dispositivos conectados e monta um **inventário de rede** (IP, MAC, fabricante, nome) exportado para CSV.
 
-### 🧰 Ferramentas que uso ou estou explorando
+- ⚡ Scan de 254 IPs otimizado de **~4 min para ~3 s** com threads
+- 🏭 Identificação de fabricante pelo prefixo do MAC (OUI)
+- 📱 Detecção de MAC aleatório, que indica dispositivos móveis
+- 🔒 Decisões de privacidade documentadas: mínima exposição de dados e inventário fora do repositório
 
-<p>
-  <img alt="Linux" src="https://img.shields.io/badge/Linux-855500?style=flat-square&amp;logo=linux&amp;logoColor=white">
-  <img alt="Wireshark" src="https://img.shields.io/badge/Wireshark-1D5BA2?style=flat-square&amp;logo=wireshark&amp;logoColor=white">
-  <img alt="Nmap" src="https://img.shields.io/badge/Nmap-8439AE?style=flat-square">
-  <img alt="Wazuh" src="https://img.shields.io/badge/Wazuh-0F766E?style=flat-square">
-  <img alt="Python" src="https://img.shields.io/badge/Python-9D2C67?style=flat-square&amp;logo=python&amp;logoColor=white">
-</p>
+`Python` · `TCP/IP` · `ARP` · `DNS` · `Threads` · `API REST`
 
-## 🚀 Projetos em destaque
+---
 
-- **[100 Days of Python](https://github.com/satiiiii/100-projects-in-python)** · Série de projetos para praticar Python e resolução de problemas.
-- **[DocMind](https://github.com/satiiiii/-docmind)** · Protótipo para consultar PDFs em português e conferir os trechos que embasam cada resposta.
-- **[Monitoramento IoT de esteiras](https://github.com/satiiiii/monitoramento-iot-esteiras)** · Projeto acadêmico em equipe que acompanha a telemetria de esteiras industriais com ESP32, Firebase e Dart.
+## 🛡️ Áreas de estudo
+
+- **Redes e infraestrutura:** Linux, TCP/IP, DNS, ARP, controle de acesso
+- **Segurança defensiva:** análise de logs, triagem de alertas, resposta a incidentes
+- **Fundamentos ofensivos:** reconhecimento e testes em laboratórios autorizados
+- **Gestão de vulnerabilidades:** priorização por risco e acompanhamento de correções
+
+## 🧰 Ferramentas
+
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
+![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat&logo=linux&logoColor=black)
+![Wireshark](https://img.shields.io/badge/Wireshark-1679A7?style=flat&logo=wireshark&logoColor=white)
+![Nmap](https://img.shields.io/badge/Nmap-0E83CD?style=flat&logoColor=white)
+![Wazuh](https://img.shields.io/badge/Wazuh-005571?style=flat&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=flat&logo=git&logoColor=white)
+
+---
+
+## 🚧 Em andamento
+
+- 🔌 **netdetective:** scan de portas e palpite de sistema operacional pelo TTL
+- 🏠 **Próximo projeto:** Mini SOC em homelab (coleta de logs, detecção e resposta)
+- 📚 Formação em cibersegurança pelo programa Hackers do Bem
+
+## 📂 Outros projetos
+
+- **[DocMind](https://github.com/satiiiii/-docmind):** assistente local que responde perguntas sobre PDFs e mostra os trechos que embasam cada resposta (RAG + Ollama)
+- **[Monitoramento IoT de esteiras](https://github.com/satiiiii/monitoramento-iot-esteiras):** projeto acadêmico em equipe com telemetria industrial usando ESP32, Firebase e Dart
+
+---
+
+## 📫 Contato
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat&logo=linkedin&logoColor=white)](COLE_AQUI_SEU_LINKEDIN)
+[![Email](https://img.shields.io/badge/Email-D14836?style=flat&logo=gmail&logoColor=white)](mailto:COLE_AQUI_SEU_EMAIL)
